@@ -1,0 +1,15 @@
+#!/bin/sh
+# main이 회의 자료가 있는 이력을 가리키지 못하게 한다. 되감기(fast-forward) 머지와 reset도 여기서 막힌다.
+[ "$1" = prepared ] || exit 0
+. "$(dirname "$0")/guard.sh"
+while read -r _old new ref; do
+  [ "$ref" = "refs/heads/$SKELETON" ] || continue
+  case "$new" in ref:*) continue ;; esac
+  is_zero "$new" && continue
+  bad=$(content_in_history "$new")
+  [ -z "$bad" ] && continue
+  echo "멈춤: $SKELETON에는 회의 자료가 들어갈 수 없습니다. 머지는 $SKELETON → $MEETINGS 방향으로만 합니다."
+  echo "$bad"
+  exit 1
+done
+exit 0

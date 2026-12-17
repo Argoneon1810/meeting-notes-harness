@@ -1,0 +1,16 @@
+#!/bin/sh
+# meetings에는 내용만, 다른 브랜치에는 뼈대만 커밋한다. 머지의 마무리는 막지 않는다.
+. "$(dirname "$0")/guard.sh"
+git rev-parse -q --verify MERGE_HEAD >/dev/null && exit 0
+staged=$(git -c core.quotepath=off diff --cached --name-only --no-renames)
+if for_meetings "$(git symbolic-ref --short -q HEAD)"; then
+  bad=$(echo "$staged" | only_skeleton)
+  say="뼈대는 $SKELETON에서 고치고 이 브랜치로 머지합니다."
+else
+  bad=$(echo "$staged" | only_content)
+  say="회의 자료는 $MEETINGS 브랜치에만 커밋합니다."
+fi
+[ -z "$bad" ] && exit 0
+echo "멈춤: $say"
+echo "$bad"
+exit 1

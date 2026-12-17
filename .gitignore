@@ -1,0 +1,29 @@
+# 아직 회의로 들이지 않은 것
+/inbox/*
+!/inbox/.gitkeep
+
+# 처리 중인 원본 미디어·전처리 중간물·추출 프레임(완료 후 허락 시 휴지통 정리)
+/processing/
+
+# main을 잠깐 꺼내 고치는 자리
+/.worktrees/
+
+# 이 프로젝트에서만 쓰는 파이썬 환경(VAD 엔진 등). 기기마다 새로 만든다
+/.venv/
+
+# 음성과 파이썬 부산물
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.amr
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+*.opus
+__pycache__/
+*.tmp

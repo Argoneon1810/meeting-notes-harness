@@ -1,0 +1,12 @@
+#!/bin/sh
+# 회의 자료가 이력에 있는 것은 어떤 이름으로도 푸시하지 않는다.
+. "$(dirname "$0")/guard.sh"
+while read -r lref lsha _rref _rsha; do
+  is_zero "$lsha" && continue
+  bad=$(content_in_history "$lsha")
+  [ -z "$bad" ] && continue
+  echo "멈춤: $lref의 이력에 회의 자료가 있어 푸시하지 않습니다."
+  echo "$bad"
+  exit 1
+done
+exit 0
