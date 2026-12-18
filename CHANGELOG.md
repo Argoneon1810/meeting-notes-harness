@@ -4,6 +4,14 @@
 
 ---
 
+## [Unreleased]
+
+### 변경
+- **공개 문서 전면 재작성 및 분리**: `docs/technical-report.md`를 [`docs/portfolio-overview.md`](docs/portfolio-overview.md)(설계 개요·책임 경계·향후 과제)와 [`docs/video-lut-report.md`](docs/video-lut-report.md)(2단계 비디오 LUT 구현 검증·실측 결과·한계)로 분리하고, `README.md`와 `guides/` 4편을 실제 코드·측정 근거에 맞춰 다시 작성했습니다.
+- **검증 범위와 트레이드오프 명시**: Claude Code 오디오 모달리티 미검증·타 하네스 이론상 대체 가능(미검증)·선택 세션 시작 훅 매핑 기여 안내, `SoundCraft` `Strip Silence` 정적 임계값 설명 정정, `audit` 전수 감사 시 `agent` 경로 입력 오디오 절감 상쇄 및 향후 사람 주도 검토 전환 과제를 문서에 반영했습니다.
+
+---
+
 ## [v0.1.0] - 2026-12-18
 
 공개 저장소 첫 릴리스입니다.

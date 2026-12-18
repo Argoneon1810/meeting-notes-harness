@@ -34,6 +34,7 @@
 
 ---
 
-## 3. 문서·기술 검토 참고 선행 프로젝트
+## 3. 문서에서 참고·검증 출처로 언급한 외부 자산
 
-포트폴리오 기술 문서([`docs/technical-report.md`](docs/technical-report.md))에서 설계 비교·선행 사례로 언급한 공개 프로젝트(`faster-whisper`, `auto-editor`, `PySceneDetect` 등)는 코드나 프롬프트를 복제하지 않고 설계 개념 대조 용도로만 인용했습니다.
+- [`docs/portfolio-overview.md`](docs/portfolio-overview.md)에서 선행 로컬 파이프라인 조사 대상으로 언급한 공개 모델(`Nemotron`, `Qwen3-ASR`, `Qwen3-ForcedAligner`, `MOSS-Transcribe-Diarize`, `Qwen3-Omni`, `Qwen3.6-35B-A3B`)의 코드나 가중치는 이 저장소에 포함하지 않습니다.
+- [`docs/video-lut-report.md`](docs/video-lut-report.md)의 구현 검증과 대조 실험에 사용한 공개 YouTube 영상은 임시 격리 환경에서만 사용하고 삭제했으며, 이 저장소에 포함하지 않습니다.

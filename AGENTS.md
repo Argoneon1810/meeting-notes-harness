@@ -49,4 +49,4 @@
 | `.agents/skills/process-meeting/` | 스킬과 그 도구 (`.claude/skills/process-meeting/`에 동일 사본 유지) |
 | `.agents/hooks.json` | 세션 시작 훅 등록(기기별 로컬 경로). `install_hook.py`가 만든다 |
 | `.githooks/` | 뼈대와 내용을 가르는 git 훅과 그 시험 |
-| `guides/` · `docs/technical-report.md` | 사용자용 목적별 가이드 및 포트폴리오 검토자용 기술 문서 |
+| `guides/` · `docs/` | 사용자용 가이드 및 포트폴리오 설계·검증 문서 |
