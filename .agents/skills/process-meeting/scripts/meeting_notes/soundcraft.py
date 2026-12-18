@@ -1,7 +1,7 @@
 """SoundCraft를 창 없이(`soundcraft-cli`) 불러, 정해 준 구간을 지우고 남은 소리를 이어 붙인다.
 
-무엇을 지울지는 `silence.py`가 정한다(SoundCraft의 Strip Silence는 쓰지 않는다: 기준이 -48 dB로
-고정이라 강의실처럼 소음이 깔린 녹음에서는 아무것도 못 지우고, 조용한 녹음에서는 작은 목소리를 지웠다).
+무엇을 지울지는 `silence.py`가 정한다(SoundCraft의 Strip Silence는 쓰지 않는다: 단일 정적 임계값
+방식이라 강의실처럼 소음이 깔린 녹음과 조용한 방의 작은 목소리를 바닥 소음에 맞춰 함께 다루기 어렵다).
 하는 일: 소리를 들여오기 → 구간마다 Clear → 빈틈 없이 붙이기(Space Clips, gap 0) → 처음부터 끝까지 Bounce.
 이 파일은 SoundCraft를 부르는 일만 한다. 무엇을 어디에 남길지는 부르는 쪽이 정한다.
 """
